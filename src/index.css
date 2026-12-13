@@ -107,10 +107,30 @@
 html { scroll-padding-top: 88px; }
 .flow-step:focus-visible { outline: 2px solid #88adff; outline-offset: 4px; }
 
+/* Keep the technical character without making the explanatory copy feel like footnotes. */
+[data-testid^="text-service-"],
+[data-testid^="text-step-"],
+[data-testid="text-process-intro"],
+[data-testid="text-approach-intro"],
+[data-testid="text-contact-prompt"] {
+  font-size: 14px;
+}
+[data-testid="status-flow-detail"] p,
+.faq-item > p {
+  font-size: 13px;
+}
+[data-testid="text-services-demo-note"],
+.technical-visual + div,
+footer .page-shell > div p:last-child {
+  font-size: 11px;
+}
+
 @media (max-width: 767px) {
   .page-shell { width: min(100% - 36px, 560px); }
   .hero-grid { background-size: 32px 32px; }
   .display { letter-spacing: -.035em; }
+  header [data-testid="link-header-whatsapp"] { padding-inline: 10px; font-size: 10px; }
+  [data-testid="nav-mobile"] a { font-size: 11px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
